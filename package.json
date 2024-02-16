@@ -13,6 +13,6 @@
   },
   "devDependencies": {},
   "scripts": {
-    "dev": "node example/example.js"
+    "dev": "node init && node example/example.js"
   }
 }
